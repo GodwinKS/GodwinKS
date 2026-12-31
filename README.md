@@ -1,5 +1,8 @@
 <!-- ==================== HEADER BANNER ==================== -->
 <p align="center">
+  <img src="./Navy & Blue Gradient Personal LinkedIn Banner.png" width="100%" alt="Godwin K S Profile Banner" />
+</p>
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=180&section=header&text=Hi%20there%2C%20I%27m%20Godwin%20K%20S&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20%40%20VIT%20Chennai%20%7C%20AI%2C%20Linux%20%26%20Cloud-to-Edge%20Systems&descAlignY=60&descSize=16" width="100%" alt="Godwin K S Profile Header Banner" />
 </p>
 
