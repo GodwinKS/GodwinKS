@@ -8,7 +8,7 @@
 
 <!-- ==================== LIVE QUICK-STAT BADGES ==================== -->
 <p align="center">
-  <a href="https://github.com/GodwinKS?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGodwinKS&query=%24.public_repos&label=Total%20Repos&logo=github&style=for-the-badge&color=38bdf8&labelColor=0f172a" alt="Total Public Repos" /></a>
+  <a href="https://github.com/GodwinKS?tab=repositories"><img src="https://img.shields.io/badge/Total%20Repos-View%20All-38bdf8?logo=github&style=for-the-badge&labelColor=0f172a" alt="Total Public Repos" /></a>
   <a href="https://github.com/GodwinKS?tab=stars"><img src="https://img.shields.io/github/stars/GodwinKS?affiliations=OWNER&label=Stars%20Got&style=for-the-badge&logo=github&color=f59e0b&labelColor=0f172a" alt="Total Stars Earned" /></a>
   <a href="https://github.com/GodwinKS?tab=followers"><img src="https://img.shields.io/github/followers/GodwinKS?label=Followers&style=for-the-badge&logo=github&color=38bdf8&labelColor=0f172a" alt="GitHub Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=GodwinKS&style=for-the-badge&color=0ea5e9&labelColor=0f172a&label=PROFILE+VIEWS" alt="Profile Views" />
@@ -60,3 +60,27 @@
 | **Gemini Capsule Injector** | Manifest V3 Chrome/Brave extension compressing large codebases and chat threads into structured context capsules with Base64/MIME ingestion, a multi-tier retry queue, and DOM `MutationObserver` injection | Manifest V3, JavaScript, Gemini 2.5 Pro API | [Repo](https://github.com/GodwinKS/capsule-injector) |
 | **GrainGuard AI** | Team-built digital twin using coupled ODEs (RK4 numerical simulation) and sensor telemetry to forecast grain spoilage thresholds | Python, RK4 Simulation, Sensor Telemetry | — |
 | **BaggageTrack** | 3-person full-stack airport baggage tracking app with passenger and staff workflows (tracking, registration, status updates, incident reporting) | React, TypeScript, Node.js, Express | [Team Repo](https://github.com/gauthami-11/Airport-baggage-tracking-system) |
+
+---
+
+### GitHub Analytics
+
+<p align="center">
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GodwinKS&theme=github_dark" alt="GodwinKS Profile Summary & Repos" />
+</p>
+
+---
+
+### Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=GodwinKS&hide_border=true&background=0d1117&stroke=30363d&ring=38bdf8&fire=f59e0b&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=38bdf8&sideLabels=8b949e&dates=8b949e" alt="GodwinKS Contribution Streak" />
+</p>
+
+---
+
+### Contribution Activity Graph (Commit Graph)
+
+<p align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=GodwinKS&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=f59e0b&area=true&area_color=1e3a5f&hide_border=true&custom_title=Contribution%20Activity%20Graph" alt="GodwinKS Contribution Activity Graph" />
+</p>
